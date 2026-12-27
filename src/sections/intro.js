@@ -17,6 +17,6 @@ export function intro(ready) {
     tl.to('#intro path', { strokeDashoffset: 0, duration: 1, stagger: .12, ease: 'power2.inOut' }).to('#intro path', { fillOpacity: 1, duration: .4, stagger: .08 }, .8).from('#intro .fish', { x: 330, opacity: 0, duration: 1.3, ease: 'power3.out' }, .5)
       .to(s, { b: -.12, duration: 1.15, ease: 'power3.in' }, 1.9).addLabel('cover').add(() => { el.classList.add('bare'); $('.logo', el).hidden = true; done(); tl.pause(); Promise.race([ready, new Promise(r => setTimeout(r, 2500))]).then(() => tl.resume()); })
       .to(s, { b: 1.25, duration: 1.35, ease: 'power3.inOut' }).add(end);
-    $('button', el).onclick = end; addEventListener('keydown', e => { if (e.key === 'Escape') end(); }, { once: true });
+    $('button', el).onclick = end; setTimeout(end, 8000); /* never keep a slow phone waiting */ addEventListener('keydown', e => { if (e.key === 'Escape') end(); }, { once: true });
   });
 }
