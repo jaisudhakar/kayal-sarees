@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kayal Sarees | Silk that moves like water</title>
+<meta name="description" content="Silk sarees with gold fish woven through them. Try a whole look, take a piece off the rail, light a lamp for the brides or weave your own.">
+<meta name="theme-color" content="#2b0714">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/art/hero/mayil.webp" fetchpriority="high">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="/src/main.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="kayal" viewBox="-1.4 -1 2.9 2"><path fill-rule="evenodd" d="M1.35 0C.95-.56.2-.72-.45-.3L-1.28-.74Q-.92 0-1.28 .74L-.45 .3C.2 .72 .95 .56 1.35 0ZM.83-.08a.2 .2 0 1 0-.4 0a.2 .2 0 1 0 .4 0Z"/><circle cx=".65" cy="-.08" r=".09"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.500 15.400 12 20 12 20Z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8.500h14l1 11.500H4ZM8.500 8.500V7a3.500 3.500 0 0 1 7 0v1.500"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.500 5.500 8 12l6.500 6.500"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9.500 5.500 16 12l-6.500 6.500"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.500v13L18.500 12Z"/></symbol>
+</svg>
+<a class="skip" href="#moods">Skip to the sarees</a>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+
+<div id="intro" hidden><div class="logo" aria-hidden="true"></div><canvas></canvas><button type="button">Skip intro</button></div>
+
+<header id="nav">
+  <nav aria-label="Main">
+    <a class="brand" href="#top" aria-label="Kayal Sarees, back to top"><svg><use href="#kayal"/></svg><b data-brand></b></a>
+    <ul>
+      <li><a href="#look">Looks</a></li><li><a href="#sarees">Sarees</a></li><li><a href="#rack">The rail</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#loom">Loom</a></li>
+    </ul>
+    <span class="tools">
+      <button id="wishBtn" class="ico" type="button" aria-label="Wishlist"><svg><use href="#i-heart"/></svg><i data-count="wish"></i></button>
+      <button id="bagBtn" class="ico" type="button" aria-label="Bag"><svg><use href="#i-bag"/></svg><i data-count="bag"></i></button>
+      <button id="menuBtn" class="ico" type="button" aria-label="Menu"><svg><use href="#i-menu"/></svg></button>
+    </span>
+    <span class="thread" aria-hidden="true"><svg><use href="#kayal"/></svg></span>
+  </nav>
+</header>
+
+<main>
+<section id="top" class="hero" aria-label="Kayal Sarees">
+  <canvas class="silk" aria-hidden="true"></canvas>
+  <h1><span class="l"><span>Silk that</span> <span>moves</span></span> <span class="r"><span>like</span> <span>water.</span></span></h1>
+  <div class="who"><img class="a" src="/art/hero/mayil.webp" alt="Woman in a peacock teal silk saree with a gold and magenta border" width="481" height="1400"><img class="b" alt="" aria-hidden="true" width="481" height="1400"></div>
+  <div class="deck">
+    <p>Silk sarees with gold fish woven through them. Move your hand over the cloth and they follow.</p>
+    <div class="pick">
+      <div class="now"><b></b><span></span><button class="btn" type="button" data-add>Add to bag</button></div>
+      <div class="sw" role="group" aria-label="Choose a silk"></div>
+    </div>
+    <div class="arr"><button class="round" type="button" data-go="-1" aria-label="Previous silk"><svg><use href="#i-prev"/></svg></button><button class="round" type="button" data-go="1" aria-label="Next silk"><svg><use href="#i-next"/></svg></button></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"></div>
+
+<section id="moods" class="moods">
+  <header><h2>Part the curtain on a moment</h2><p>Six occasions, each behind its own silk. Pick one and go straight to what suits it.</p></header>
+  <ul class="arches"></ul>
+</section>
+
+<section id="look" class="look">
+  <div class="line" aria-hidden="true"></div>
+  <div class="say"><h2>Try the whole look</h2><h3></h3><p></p>
+    <div class="arr"><button class="round" type="button" data-go="-1" aria-label="Previous look"><svg><use href="#i-prev"/></svg></button><button class="round" type="button" data-go="1" aria-label="Next look"><svg><use href="#i-next"/></svg></button><button class="link" type="button" data-whole hidden>See the whole look</button></div></div>
+  <div class="bits"><ul></ul><button class="btn wide" type="button" data-full></button></div>
+</section>
+
+<section id="yards" class="yards"><div class="pin">
+  <header><h2>Six yards, end to end</h2><p class="far"><output>0.0</output> of 5.5 metres</p></header>
+  <canvas aria-hidden="true"></canvas>
+  <ol><li><b>The body</b>Gold motifs scattered on shot silk. This part becomes the pleats.</li><li><b>The border</b>A heavier edge, so the saree falls straight when you walk.</li><li><b>The pallu</b>The end that goes over the shoulder. Nearly all of the gold lives here.</li></ol>
+</div></section>
+
+<section id="muse" class="muse">
+  <canvas role="img" aria-label="Ten women in silk sarees, printed along one long ribbon of cloth"></canvas>
+  <header><h2>Ten sarees on one long ribbon</h2></header>
+  <div class="cap"><div><b></b><p></p></div><span></span><button class="btn" type="button" data-add>Add to bag</button>
+  <div class="arr"><button class="round" type="button" data-go="-1" aria-label="Previous saree"><svg><use href="#i-prev"/></svg></button><button class="round" type="button" data-go="1" aria-label="Next saree"><svg><use href="#i-next"/></svg></button></div></div>
+</section>
+
+<section id="sarees" class="sarees">
+  <header><h2>Every saree in the house</h2>
+    <form><div class="tabs" role="group" aria-label="Kind of silk"></div><label><span class="sr">Colour</span><select name="colour"></select></label><label><span class="sr">Price</span><select name="price"></select></label><output></output></form></header>
+  <div class="arc"></div>
+  <div class="cap"><div class="arr"><button class="round" type="button" data-go="-1" aria-label="Previous saree"><svg><use href="#i-prev"/></svg></button></div><div class="mid"><b></b><span></span><div><button class="btn" type="button" data-add>Add to bag</button><button class="round" type="button" data-wish aria-label="Save to wishlist"><svg><use href="#i-heart"/></svg></button></div></div><div class="arr"><button class="round" type="button" data-go="1" aria-label="Next saree"><svg><use href="#i-next"/></svg></button></div></div>
+</section>
+
+<section id="rack" class="rack">
+  <header><h2>Take something off the rail</h2><div class="tabs" role="group" aria-label="What hangs on the rail"></div></header>
+  <div class="rail"><canvas aria-hidden="true"></canvas><div class="hooks"></div></div>
+  <footer><p>Drag the rail and the clothes swing. Tap one to see its back.</p><div class="arr"><button class="round" type="button" data-go="-1" aria-label="Move the rail back"><svg><use href="#i-prev"/></svg></button><button class="round" type="button" data-go="1" aria-label="Move the rail on"><svg><use href="#i-next"/></svg></button></div></footer>
+</section>
+
+<section id="films" class="films">
+  <header><h2>Five short films</h2><p>Five seconds each. Tap one to fill the screen.</p></header>
+  <ul></ul>
+</section>
+
+<section id="bridal" class="bridal">
+  <div class="hall"><img src="/art/temple.webp" alt="" loading="lazy" width="2000" height="1125"><canvas class="light" aria-hidden="true"></canvas></div>
+  <img class="bride" alt=""><canvas class="air" aria-hidden="true"></canvas>
+  <div class="say"><h2>Light a lamp, meet a bride</h2><b></b><span></span><button class="btn gold" type="button" data-add>Add to bag</button></div>
+  <div class="lamps" role="group" aria-label="Seven brides"></div>
+</section>
+
+<section id="loom" class="loom">
+  <div class="bench"><canvas role="img" aria-label="Your saree being woven on the loom"></canvas></div>
+  <div class="say"><h2>Weave your own</h2><p>Choose a silk for each part. The loom starts again with every change.</p>
+    <div class="parts" role="group" aria-label="Part of the saree"></div>
+    <div class="sw big" role="group" aria-label="Silk for this part"></div>
+    <p class="sum"><s></s> <b></b> <span>10% off, because you did the choosing</span></p>
+    <button class="btn wide" type="button" data-add>Add my saree to bag</button></div>
+</section>
+</main>
+
+<footer id="end" class="end">
+  <canvas aria-hidden="true"></canvas>
+  <p class="big sr">Kayal</p>
+  <div class="foot"><p>Kayal is Tamil for the carp, and an old compliment for beautiful eyes. <span lang="ta" data-tamil></span></p>
+  <ul><li><a href="#look">Looks</a></li><li><a href="#sarees">Sarees</a></li><li><a href="#rack">The rail</a></li><li><a href="#films">Films</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#loom">Loom</a></li></ul>
+  <p class="demo">Demo store. Names and prices are samples, and the women in the pictures are AI generated.</p></div>
+</footer>
+
+<dialog id="drawer" aria-label="Bag and wishlist"><div class="in">
+  <div class="top"><div role="tablist"><button role="tab" type="button" data-tab="bag">Bag</button><button role="tab" type="button" data-tab="wish">Wishlist</button></div><button class="ico" type="button" data-close aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+  <ul class="items"></ul>
+  <div class="sum"><p>Total <b></b></p><button class="btn wide" type="button" data-pay>Check out</button><p class="note" hidden>This is a demo store, so nothing can be paid for yet.</p></div>
+</div></dialog>
+<dialog id="menu" aria-label="Menu"><button class="ico" type="button" data-close aria-label="Close menu"><svg><use href="#i-x"/></svg></button><ul><li><a href="#moods">Occasions</a></li><li><a href="#look">Looks</a></li><li><a href="#sarees">Sarees</a></li><li><a href="#rack">The rail</a></li><li><a href="#films">Films</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#loom">Loom</a></li></ul></dialog>
+<dialog id="take" aria-label="Piece from the rail"><button class="ico" type="button" data-close aria-label="Hang it back"><svg><use href="#i-x"/></svg></button><div class="flip"><img class="f" alt=""><img class="k" alt=""></div><div class="txt"><h3></h3><p class="pr"></p><div class="tabs side" role="group" aria-label="Side"><button type="button" data-side="f">Front</button><button type="button" data-side="k">Back</button></div><fieldset><legend>Size</legend></fieldset><div class="row"><button class="btn" type="button" data-add>Add to bag</button><button class="round" type="button" data-wish aria-label="Save to wishlist"><svg><use href="#i-heart"/></svg></button></div></div></dialog>
+<dialog id="story" aria-label="Film"><div class="bars"></div><video playsinline muted></video><div class="cap"><b></b><span></span></div><button class="ico" type="button" data-close aria-label="Close film"><svg><use href="#i-x"/></svg></button><button class="ico pause" type="button" aria-label="Pause"><svg><use href="#i-pause"/></svg></button><button class="half" type="button" data-go="-1" aria-label="Previous film"></button><button class="half n" type="button" data-go="1" aria-label="Next film"></button></dialog>
+</body>
+</html>
