@@ -32,7 +32,7 @@ export function hero() {
     silk.draw(t);
   };
   if (silk) { if (calm) { silk.u.uFishOn.value = 1; silk.swim(0, 1.6, null, .24); silk.fish.forEach((f, n) => { f.x = .2 + n * .22; f.y = .3 + n * .37 % .5; f.a = n; }); silk.swim(0, 1.6, null, .24); silk.draw(2); } else stage(el, { draw }); }
-  const plan = () => { clearTimeout(timer); if (!calm && auto > 0) timer = setTimeout(() => { if (document.hidden || scrollY > innerHeight * .5) return plan(); auto--; go(i + 1); plan(); }, 6500); };
+  const plan = () => { clearTimeout(timer); if (!calm && auto > 0) timer = setTimeout(async () => { if (document.hidden || scrollY > innerHeight * .5) return plan(); await img(src(heroOrder[(i + 1) % heroOrder.length])); if (auto <= 0) return; auto--; go(i + 1); plan(); }, 6500); };
   const hand = n => { auto = 0; clearTimeout(timer); go(n); };
   box.onclick = e => { const b = e.target.closest('button'); if (b) hand(heroOrder.indexOf(b.dataset.silk)); };
   $$('[data-go]', el).forEach(b => { b.onclick = () => hand(i + +b.dataset.go); });
